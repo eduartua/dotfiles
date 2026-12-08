@@ -60,8 +60,9 @@ Edit files in the repo; `~` only holds links to them.
   `/etc/mango/config.conf`, the installed default. Mango 0.18+ only accepts
   snake_case names (`monitor_rule`, `exec_once`); older names fail with
   "Unknown keyword".
-- **Monitors:** `monitor_rule` lines in `mango/.config/mango/rules.conf`.
-  Get names with `wlr-randr`.
+- **Monitors:** `monitor_rule` lines in `mango/.config/mango/rules.conf`
+  (Samsung left, Dell right, both scale 2). Get names with `wlr-randr`.
+  Super+Shift+r applies changes; no relogin needed.
 - **DMS:** change settings in the DMS settings window; `settings.json` in the
   repo updates by itself, so commit it afterwards. Border size, gaps and
   colors for Mango also come from DMS.
