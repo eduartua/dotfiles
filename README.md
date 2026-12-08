@@ -69,7 +69,8 @@ Edit files in the repo; `~` only holds links to them.
 
 ## Keybindings
 
-Super is the main modifier. Ctrl and Alt are left free for apps.
+Super is the main modifier (on this Keychron K2: the key labeled "option").
+Ctrl and Alt are left free for apps, except Ctrl+Left/Right.
 
 | Keys | Action |
 |---|---|
@@ -94,6 +95,9 @@ Super is the main modifier. Ctrl and Alt are left free for apps.
 | Super+1–9 | View tag |
 | Super+Shift+1–9 | Move window to tag and follow it |
 | Super+Ctrl+1–9 | Also show that tag's windows |
+| Super+Left / Super+Right | Previous / next tag |
+| Ctrl+Left / Ctrl+Right | Previous / next tag that has windows |
+| Super+Ctrl+Left / Super+Ctrl+Right | Move window to previous / next tag |
 | Super+, / Super+. | Focus monitor left / right |
 | Super+Shift+, / Super+Shift+. | Move window to monitor left / right |
 | Super+Shift+r | Reload Mango config |
