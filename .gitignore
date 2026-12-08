@@ -1,0 +1,8 @@
+# Machine-specific or secret files: never commit these.
+local.conf
+*.local
+.bashrc.local
+
+# DMS rewrites its whole config folder; only settings.json is tracked.
+dms/.config/dms/*
+!dms/.config/dms/settings.json
