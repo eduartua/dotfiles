@@ -1,0 +1,5 @@
+android-studio
+google-chrome
+slack-desktop
+visual-studio-code-bin
+yay
