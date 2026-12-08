@@ -1,0 +1,7 @@
+# Copy to local.conf in this folder for settings only this machine needs,
+# or values that must stay out of git. local.conf is gitignored and loaded
+# last, so it overrides everything else.
+#
+# Examples:
+# monitor_rule=name:^eDP-1$,scale:1.5
+# env=SOME_API_TOKEN,changeme
