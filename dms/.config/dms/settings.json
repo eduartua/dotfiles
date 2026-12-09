@@ -59,5 +59,6 @@
     "dms_settings_search": {
       "trigger": "?"
     }
-  }
+  },
+  "lockBeforeSuspend": true
 }
