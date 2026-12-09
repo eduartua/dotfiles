@@ -46,7 +46,8 @@ Not stowed:
    would replace to `~/.config-backup-<date>_<time>/`, stows every package,
    sets up DMS and checks the Mango config.
 3. Copy the [system files](#system-files) you need.
-4. Log out and log in on tty1. Mango starts, and DMS starts with it.
+4. Enable Bluetooth (DMS manages it from the bar): `sudo systemctl enable --now bluetooth`.
+5. Log out and log in on tty1. Mango starts, and DMS starts with it.
 
 To relink configs only (no package installs): `./install.sh --stow-only`.
 To link one package by hand: `stow --no-folding -t ~ foot`.
