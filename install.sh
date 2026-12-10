@@ -16,7 +16,7 @@ cd "$DOTFILES"
 # Linked file by file (--no-folding): the folders in ~/.config stay real, so
 # files other programs generate there (e.g. ~/.config/mango/dms/) stay out
 # of the repo.
-FILE_PACKAGES=(bash fontconfig foot mango)
+FILE_PACKAGES=(bash fontconfig foot mango starship)
 # DMS rewrites files in its folder, so ~/.config/dms is linked as one folder;
 # a file link could be replaced by a plain file when DMS saves.
 DIR_PACKAGES=(dms)

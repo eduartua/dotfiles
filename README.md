@@ -13,8 +13,9 @@ Each top-level folder is a stow package that mirrors the path from `$HOME`:
 |---|---|---|
 | `mango/` | `~/.config/mango/*.conf` | `config.conf` sources `rules.conf`, `autostart.conf`, the DMS files and `binds.conf` |
 | `dms/` | `~/.config/dms/` (whole folder) | only `settings.json` is tracked |
-| `foot/` | `~/.config/foot/foot.ini` | colors come from DMS |
-| `bash/` | `~/.bashrc`, `~/.bash_profile` | `.bash_profile` starts Mango on tty1 |
+| `foot/` | `~/.config/foot/foot.ini` | colors come from DMS; Ctrl+Shift+o opens a visible URL, Ctrl+Shift+y copies one |
+| `bash/` | `~/.bashrc`, `~/.bash_profile` | `.bash_profile` starts Mango on tty1; fzf gives Ctrl+R history, Ctrl+T files, Alt+C cd |
+| `starship/` | `~/.config/starship.toml` | prompt: starship's Tokyo Night preset |
 | `fontconfig/` | `~/.config/fontconfig/fonts.conf` | |
 
 Not stowed:

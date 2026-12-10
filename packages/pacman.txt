@@ -1,6 +1,7 @@
 amd-ucode
 base
 base-devel
+bash-completion
 bluez
 bluez-utils
 btop
@@ -13,6 +14,7 @@ fastfetch
 firefox
 flameshot
 foot
+fzf
 git
 github-cli
 gnome-keyring
@@ -40,6 +42,7 @@ rofi
 rtkit
 slurp
 spotify-launcher
+starship
 stow
 sudo
 terminus-font

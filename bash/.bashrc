@@ -7,7 +7,7 @@
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
-PS1='[\u@\h \W]\$ '
+PS1='[\u@\h \W]\$ '  # fallback; starship replaces it below
 
 # User scripts
 export PATH="$HOME/.local/bin:$PATH"
@@ -19,5 +19,17 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 
+# Google Cloud SDK (installed by hand into ~/google-cloud-sdk)
+[[ -f ~/google-cloud-sdk/path.bash.inc ]] && . ~/google-cloud-sdk/path.bash.inc
+[[ -f ~/google-cloud-sdk/completion.bash.inc ]] && . ~/google-cloud-sdk/completion.bash.inc
+
+# Tab completion (bash-completion) is loaded by /etc/bash.bashrc.
+
+# fzf: Ctrl+R history, Ctrl+T files, Alt+C cd, `**<Tab>` completion
+command -v fzf >/dev/null && eval "$(fzf --bash)"
+
 # Machine-specific settings and secrets (tokens etc.), not in git.
 [[ -f ~/.bashrc.local ]] && . ~/.bashrc.local
+
+# Prompt; starship wants to be last (config: ~/.config/starship.toml)
+command -v starship >/dev/null && eval "$(starship init bash)"
