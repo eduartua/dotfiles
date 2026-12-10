@@ -34,6 +34,17 @@ Not stowed:
   is in `config.conf`).
 - Everything DMS generates in `~/.config/dms/` other than `settings.json`.
 
+### Installed by hand
+
+Not in `packages/`, so `install.sh` does not install them. Use each tool's
+own installer; `.bashrc` already puts `~/.local/bin` on `PATH` and loads
+gcloud if it is there.
+
+- Claude Code: `~/.local/bin/claude`.
+- Antigravity CLI: `~/.local/bin/agy`.
+- AWS CLI v2: `~/.local/share/aws-cli/`, linked as `~/.local/bin/aws`.
+- Google Cloud SDK: `~/google-cloud-sdk/`.
+
 ## Restore on a fresh install
 
 1. Install Arch with a user, `git` and network.
