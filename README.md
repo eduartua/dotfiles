@@ -15,6 +15,7 @@ Each top-level folder is a stow package that mirrors the path from `$HOME`:
 | `dms/` | `~/.config/dms/` (whole folder) | only `settings.json` is tracked |
 | `foot/` | `~/.config/foot/foot.ini` | colors come from DMS; Ctrl+Shift+o opens a visible URL, Ctrl+Shift+y copies one |
 | `bash/` | `~/.bashrc`, `~/.bash_profile` | `.bash_profile` starts Mango on tty1; fzf gives Ctrl+R history, Ctrl+T files, Alt+C cd |
+| `readline/` | `~/.inputrc` | Up/Down search history for commands starting with what's typed |
 | `starship/` | `~/.config/starship.toml` | prompt: starship's Tokyo Night preset |
 | `fontconfig/` | `~/.config/fontconfig/fonts.conf` | |
 

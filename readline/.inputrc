@@ -1,0 +1,7 @@
+# Keep Arch's defaults: a ~/.inputrc replaces /etc/inputrc otherwise.
+$include /etc/inputrc
+
+# Up/Down search history for commands starting with what's typed.
+# With nothing typed they step through all history, as before.
+"\e[A": history-search-backward
+"\e[B": history-search-forward
