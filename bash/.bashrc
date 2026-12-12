@@ -7,6 +7,7 @@
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+[[ -f ~/.bash_aliases ]] && . ~/.bash_aliases
 PS1='[\u@\h \W]\$ '  # fallback; starship replaces it below
 
 # User scripts

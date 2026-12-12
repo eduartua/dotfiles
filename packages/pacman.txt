@@ -20,6 +20,8 @@ github-cli
 gnome-keyring
 grim
 kimageformats
+kubectl
+kubectx
 libva-utils
 linux
 linux-firmware
