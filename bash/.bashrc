@@ -23,6 +23,13 @@ esac
 # Google Cloud SDK (installed by hand into ~/google-cloud-sdk)
 [[ -f ~/google-cloud-sdk/path.bash.inc ]] && . ~/google-cloud-sdk/path.bash.inc
 [[ -f ~/google-cloud-sdk/completion.bash.inc ]] && . ~/google-cloud-sdk/completion.bash.inc
+# Move the SDK's bin to the end of PATH, so pacman's kubectl wins over its copy.
+if [[ :$PATH: == *":$HOME/google-cloud-sdk/bin:"* ]]; then
+  PATH=:$PATH:
+  PATH=${PATH//":$HOME/google-cloud-sdk/bin:"/:}
+  PATH=${PATH#:}
+  PATH=${PATH%:}:$HOME/google-cloud-sdk/bin
+fi
 
 # Tab completion (bash-completion) is loaded by /etc/bash.bashrc.
 

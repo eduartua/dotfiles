@@ -7,6 +7,7 @@ alias ga='git add'
 alias gaa='git add --all'
 alias gc='git commit --verbose'
 alias gcmsg='git commit --message'
+alias gcam='git commit --all --message'
 alias gco='git checkout'
 alias gcb='git checkout -b'
 alias gsw='git switch'
@@ -34,7 +35,7 @@ if declare -F _comp_load >/dev/null; then
   if _comp_load git; then
     __git_complete g __git_main
     # gco -> _git_checkout, gds -> _git_diff, etc. (the alias's git subcommand)
-    for a in gst ga gaa gc gcmsg gco gcb gsw gb gd gds gf gl gp grb glo glog gsta gstp; do
+    for a in gst ga gaa gc gcmsg gcam gco gcb gsw gb gd gds gf gl gp grb glo glog gsta gstp; do
       set -- ${BASH_ALIASES[$a]}
       __git_complete "$a" "_git_${2}"
     done
