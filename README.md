@@ -124,8 +124,6 @@ Ctrl and Alt are left free for apps, except Ctrl+Left/Right.
 `system/` mirrors `/`. These are not linked; copy them as root:
 
 ```sh
-# Wi-Fi (network blocks with passwords are added on the machine, never committed)
-sudo install -m 600 system/etc/wpa_supplicant/wpa_supplicant-wlp2s0.conf /etc/wpa_supplicant/
 # Security keys (YubiKey etc.) usable without root
 sudo install -m 644 system/etc/udev/rules.d/70-u2f.rules /etc/udev/rules.d/
 sudo udevadm control --reload
