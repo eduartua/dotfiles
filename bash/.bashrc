@@ -13,6 +13,9 @@ PS1='[\u@\h \W]\$ '  # fallback; starship replaces it below
 # User scripts
 export PATH="$HOME/.local/bin:$PATH"
 
+# ssh-agent from systemd (systemctl --user enable --now ssh-agent)
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
+
 # pnpm global packages
 export PNPM_HOME="$HOME/.local/share/pnpm"
 case ":$PATH:" in
